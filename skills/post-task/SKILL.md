@@ -4,19 +4,20 @@ description: >
   Post a task on Airtasker by guiding the user through a structured conversation
   to capture job details, location, timing, and budget, then submitting via the
   Airtasker MCP server. Use when asked to post a task, create a task, or hire
-  someone on Airtasker. Prerequisites: Airtasker account, payment method configured,
-  and MCP server authenticated at mcp.airtasker.com/mcp.
+  someone on Airtasker. Prerequisites: an Airtasker account, a way to pay (credits,
+  a payment method or a membership), and an MCP server authenticated at
+  mcp.airtasker.com/mcp.
 model: sonnet
 context: inherit
 user-invocable: true
 allowed-tools:
-  - mcp__airtasker_mcp_server__post_task
+  - mcp__plugin_airtasker_airtasker__post_task
 argument-hint: "[optional: brief task description]"
 ---
 
 ## GOAL
 
-Guide the user through a structured 4-step conversation to capture everything
+Guide the user through a structured 5-step conversation to capture everything
 needed for a well-described Airtasker task, then post it via `post_task`.
 
 The more detail in the description, the better quality offers the user will
@@ -225,4 +226,3 @@ arrive within minutes to hours — not immediately.
 - `price` must be a positive integer (whole dollars only).
 - `timeless_date` is required whenever `date_type` is `"on_date"` or
   `"before_date"`. Do not call `post_task` without it in those cases.
-- Do not skip the `get_task_info` eligibility check before posting.
