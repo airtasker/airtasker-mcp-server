@@ -1,18 +1,7 @@
 ---
 name: post-task
-description: >
-  Post a task on Airtasker by guiding the user through a structured conversation
-  to capture job details, location, timing, and budget, then submitting via the
-  Airtasker MCP server. Use when asked to post a task, create a task, or hire
-  someone on Airtasker. Prerequisites: an Airtasker account, a way to pay (credits,
-  a payment method or a membership), and an MCP server authenticated at
-  mcp.airtasker.com/mcp.
+description: "Post a task on Airtasker by guiding the user through a structured conversation to capture job details, location, timing, and budget, then submitting via the Airtasker MCP server. Use when asked to post a task, create a task, or hire someone on Airtasker. Prerequisites: an Airtasker account, a way to pay (credits, a payment method or a membership), and an MCP server authenticated at mcp.airtasker.com/mcp."
 model: sonnet
-context: inherit
-user-invocable: true
-allowed-tools:
-  - mcp__plugin_airtasker_airtasker__post_task
-argument-hint: "[optional: brief task description]"
 ---
 
 ## GOAL
