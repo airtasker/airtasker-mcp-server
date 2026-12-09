@@ -1,5 +1,4 @@
 {
-  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "airtasker",
   "displayName": "Airtasker",
   "version": "0.1.0",
@@ -11,7 +10,7 @@
   "homepage": "https://github.com/airtasker/airtasker-mcp-server",
   "repository": "https://github.com/airtasker/airtasker-mcp-server",
   "license": "Apache-2.0",
-  "category": "lifestyle",
   "keywords": ["airtasker", "mcp", "marketplace", "tasks", "gig-economy"],
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "privacyPolicyUrl": "https://www.airtasker.com/privacy/"
 }
