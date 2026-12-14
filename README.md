@@ -113,24 +113,3 @@ Guides you through posting a task on Airtasker — capturing job details, locati
 /airtasker:post-task
 /airtasker:post-task help moving a 2-bedroom apartment
 ```
-
-## Plugin packages
-
-Each client reads its own manifest:
-
-| Client | Manifest |
-|--------|---|
-| Claude Code | `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json` |
-| Cursor | `.cursor-plugin/plugin.json` |
-| ChatGPT and Codex | `.codex-plugin/plugin.json` |
-
-### Releasing a ChatGPT plugin update
-
-Tool changes go live without a new plugin version. Deploy the MCP server, then in the OpenAI Platform open the plugin, select **MCPs** and **Rescan**. OpenAI also scans the server daily. A new tool stays unavailable until it passes OpenAI's checks.
-
-Metadata changes (description, links, category) need a new package version:
-
-1. Edit `.codex-plugin/plugin.json` and bump `version` (for example, `1.0.0` to `1.1.0`).
-2. Zip the package, including the `.codex-plugin` folder.
-3. In the OpenAI Platform, open the plugin and select **Create draft from ZIP**.
-4. Resolve any blocking findings, submit for review, then publish.
