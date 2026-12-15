@@ -2,21 +2,25 @@
 
 # Airtasker MCP Server
 
-Let AI agents do things on Airtasker — browse and post tasks, view offers, manage activity — all through an MCP server.
+Let AI agents do things on Airtasker — browse and post tasks, make and review offers, hire a Tasker — all through an MCP server.
 
 ## What you can do
 
 ### Tools
 
-| Tool | What it does |
-|------|---|
-| `browse_tasks` | Search the Airtasker marketplace |
-| `get_task` | Pull full task details |
-| `post_task` | Post a new task |
-| `get_my_tasks` | See your tasks |
-| `get_offers` | Check offers on your tasks |
-| `accept_offer` | Hire a tasker and escrow payment |
-| `get_profile` | Look up a public user profile |
+The hosted server is version 1.1.0. The hint columns show the MCP tool annotations each tool declares.
+
+| Tool | What it does | Read-only | Destructive | Open world |
+|------|---|---|---|---|
+| `browse_tasks` | Search the Airtasker marketplace | Yes | No | No |
+| `get_task` | Pull full task details | Yes | No | No |
+| `post_task` | Post a new task | No | No | Yes |
+| `get_my_tasks` | See your tasks | Yes | No | No |
+| `get_offers` | Check offers on your tasks | Yes | No | No |
+| `get_offer_replies` | Read the conversation under an offer on your task | Yes | No | No |
+| `accept_offer` | Hire a Tasker and escrow payment | No | Yes | No |
+| `make_offer` | Make an offer on a task as a Tasker | No | No | Yes |
+| `get_profile` | Look up a public user profile | Yes | No | No |
 
 ### Skills
 
@@ -34,6 +38,10 @@ Let AI agents do things on Airtasker — browse and post tasks, view offers, man
 - A payment method set up, or
 - An Airtasker membership
 
+**To make an offer:**
+- A bank account and billing address on your Airtasker account
+- A mobile number, for in-person tasks
+
 ## Security
 
 Your data is protected:
@@ -49,8 +57,9 @@ Specifically:
 - Browse tasks
 - View public task info
 - Access your tasks and their private details
-- View offers on your tasks
+- View offers on your tasks and the replies under them
 - Accept an offer (this charges the connection fee for non-members)
+- Make an offer on someone else's task (the offer is publicly visible on the task)
 
 ## Set it up
 
@@ -90,6 +99,10 @@ Install the Airtasker plugin from the Cursor Marketplace, or add the MCP server 
 ```
 
 Cursor opens the OAuth login the first time the server connects.
+
+### For ChatGPT
+
+Find **Airtasker** in the ChatGPT apps directory and connect your Airtasker account.
 
 ## How to use Airtasker Skills
 
