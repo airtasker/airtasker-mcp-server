@@ -39,8 +39,7 @@ The hosted server is version 1.1.0. The hint columns show the MCP tool annotatio
 - An Airtasker membership
 
 **To make an offer:**
-- A bank account and billing address on your Airtasker account
-- A mobile number, for in-person tasks
+- A complete Airtasker profile: profile photo, date of birth, mobile number, billing address and bank account
 
 ## Security
 
